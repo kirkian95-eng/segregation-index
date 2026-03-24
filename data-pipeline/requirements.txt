@@ -1,0 +1,8 @@
+requests
+pandas
+numpy
+geopandas
+shapely
+pyogrio
+tqdm
+openpyxl
